@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OBINECHE PETER - Frontend Developer</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        max-width: 850px;
+        margin: 0 auto;
+        padding: 40px 50px;
+        background: #fff;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 30px;
+        border-bottom: 3px solid #2563eb;
+        padding-bottom: 20px;
+      }
+
+      .header h1 {
+        font-size: 32px;
+        color: #1e40af;
+        margin-bottom: 5px;
+        letter-spacing: 1px;
+      }
+
+      .header h2 {
+        font-size: 18px;
+        color: #64748b;
+        font-weight: 400;
+        margin-bottom: 15px;
+      }
+
+      .contact-info {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        font-size: 14px;
+        color: #475569;
+      }
+
+      .contact-info a {
+        color: #2563eb;
+        text-decoration: none;
+      }
+
+      .contact-info a:hover {
+        text-decoration: underline;
+      }
+
+      .section {
+        margin-bottom: 25px;
+      }
+
+      .section-title {
+        font-size: 20px;
+        color: #1e40af;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 8px;
+        margin-bottom: 15px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .summary {
+        font-size: 15px;
+        line-height: 1.8;
+        color: #475569;
+        text-align: justify;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+
+      .skill-item {
+        background: #f1f5f9;
+        padding: 8px 12px;
+        border-radius: 5px;
+        font-size: 14px;
+        text-align: center;
+        color: #334155;
+      }
+
+      .experience-item {
+        margin-bottom: 20px;
+      }
+
+      .experience-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 5px;
+      }
+
+      .experience-title {
+        font-size: 17px;
+        font-weight: 600;
+        color: #1e293b;
+      }
+
+      .experience-company {
+        font-size: 15px;
+        color: #2563eb;
+        margin-bottom: 3px;
+      }
+
+      .experience-tech {
+        font-size: 13px;
+        color: #64748b;
+        font-style: italic;
+        margin-bottom: 8px;
+      }
+
+      .experience-date {
+        font-size: 14px;
+        color: #64748b;
+      }
+
+      .experience-list {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .experience-list li {
+        padding-left: 20px;
+        margin-bottom: 6px;
+        position: relative;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #475569;
+      }
+
+      .experience-list li:before {
+        content: "▸";
+        position: absolute;
+        left: 0;
+        color: #2563eb;
+        font-weight: bold;
+      }
+
+      .education-item {
+        margin-bottom: 15px;
+      }
+
+      .education-degree {
+        font-size: 15px;
+        font-weight: 600;
+        color: #1e293b;
+      }
+
+      .education-school {
+        font-size: 14px;
+        color: #64748b;
+        margin-bottom: 3px;
+      }
+
+      .education-year {
+        font-size: 13px;
+        color: #64748b;
+      }
+
+      .two-column {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 30px;
+      }
+
+      @media print {
+        body {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>OBINECHE PETER</h1>
+      <h2>Frontend Developer</h2>
+      <div class="contact-info">
+        <span>Lagos, Nigeria</span>
+        <span>|</span>
+        <span>+234 802 418 1929</span>
+        <span>|</span>
+        <a href="mailto:hoverexs@gmail.com">hoverexs@gmail.com</a>
+        <span>|</span>
+        <a href="https://linkedin.com/in/peter-obineche" target="_blank"
+          >LinkedIn</a
+        >
+        <span>|</span>
+        <a href="https://github.com/PETEROBINECHE" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">Professional Summary</h3>
+      <p class="summary">
+        Frontend Developer specializing in React.js and modern web technologies
+        with hands-on experience building production-ready applications. Proven
+        track record in developing responsive, user-centric interfaces and
+        collaborating effectively in Agile teams. Skilled in API integration,
+        component-based architecture, and delivering mobile-first experiences.
+        Strong problem-solver with excellent communication skills and a passion
+        for creating efficient, accessible web solutions.
+      </p>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">Technical Skills</h3>
+      <div class="skills-grid">
+        <div class="skill-item">React.js</div>
+        <div class="skill-item">JavaScript (ES6+)</div>
+        <div class="skill-item">HTML5 & CSS3</div>
+        <div class="skill-item">Styled-Components</div>
+        <div class="skill-item">Tailwind CSS</div>
+        <div class="skill-item">Responsive Design</div>
+        <div class="skill-item">Git & GitHub</div>
+        <div class="skill-item">RESTful APIs</div>
+        <div class="skill-item">Axios</div>
+        <div class="skill-item">Recharts</div>
+        <div class="skill-item">Figma</div>
+        <div class="skill-item">Agile/Scrum</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">Professional Experience</h3>
+
+      <div class="experience-item">
+        <div class="experience-header">
+          <div>
+            <div class="experience-title">Frontend Developer</div>
+            <div class="experience-company">
+              KWIKQ – Smart Queue Management System
+            </div>
+            <div class="experience-tech">
+              React • Styled-Components • Recharts • Git • Axios • Vercel
+            </div>
+          </div>
+          <div class="experience-date">2025</div>
+        </div>
+        <ul class="experience-list">
+          <li>
+            Developed a full-featured admin dashboard for managing multiple
+            branch locations and onboarding new branches, serving real-time
+            queue management needs
+          </li>
+          <li>
+            Built real-time analytics dashboard displaying customer flow trends,
+            weekly volume metrics, wait times, and hourly distribution patterns
+            using Recharts library
+          </li>
+          <li>
+            Implemented secure authentication system including sign-in, password
+            recovery, and reset functionality with comprehensive form validation
+          </li>
+          <li>
+            Engineered responsive UI components (sidebar navigation, modals,
+            loading states) ensuring seamless mobile-first experience across all
+            devices (360px to desktop)
+          </li>
+          <li>
+            Collaborated with backend engineers on API design and Swagger
+            documentation, ensuring smooth integration and real-time data
+            synchronization
+          </li>
+          <li>
+            Participated in Agile development with 8-member team (4 Frontend, 2
+            Backend, 2 Designers) through daily stand-ups and sprint planning
+          </li>
+          <li>
+            Successfully delivered production-ready application on schedule:
+            <a href="https://kwik-q.vercel.app" target="_blank"
+              >kwik-q.vercel.app</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="experience-header">
+          <div>
+            <div class="experience-title">Sales Representative</div>
+            <div class="experience-company">Tonychuks Tools, Kebbi State</div>
+          </div>
+          <div class="experience-date">2019 - 2023</div>
+        </div>
+        <ul class="experience-list">
+          <li>
+            Increased monthly sales by 15% through effective customer
+            relationship management and problem-solving
+          </li>
+          <li>
+            Successfully managed high-value transaction exceeding ₦50 million in
+            manager's absence, demonstrating reliability and business acumen
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">Education</h3>
+
+      <div class="education-item">
+        <div class="education-degree">
+          Software Development (Frontend Specialization)
+        </div>
+        <div class="education-school">The Curve Africa by Kora</div>
+        <div class="education-year">2025</div>
+      </div>
+
+      <div class="education-item">
+        <div class="education-degree">
+          Bachelor of Science in Computer Science
+        </div>
+        <div class="education-school">
+          Kebbi State University of Science and Technology, Nigeria
+        </div>
+        <div class="education-year">2024 • GPA: 4.01/5.00</div>
+      </div>
+
+      <div class="education-item">
+        <div class="education-degree">NABTEB Computer Craft</div>
+        <div class="education-school">
+          Government Technical College, Ado Soba
+        </div>
+        <div class="education-year">2018</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">Industrial Training</h3>
+
+      <div class="education-item">
+        <div class="education-degree">
+          Desktop Publishing & Cybercafé Operations
+        </div>
+        <div class="education-school">Timso.com.Sys</div>
+        <div class="education-year">8 months</div>
+      </div>
+
+      <div class="education-item">
+        <div class="education-degree">
+          Computer Hardware Repair & Maintenance
+        </div>
+        <div class="education-school">
+          William Global Limited (Government Technical College)
+        </div>
+        <div class="education-year">6 months</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="section-title">Additional Information</h3>
+      <p style="font-size: 14px; color: #475569; line-height: 1.8">
+        <strong>Languages:</strong> English (Fluent), Igbo (Native)<br />
+        <strong>Soft Skills:</strong> Team Collaboration, Leadership,
+        Problem-Solving, Adaptability, Customer Service
+      </p>
+    </div>
+  </body>
+</html>
